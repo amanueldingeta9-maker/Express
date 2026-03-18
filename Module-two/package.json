@@ -1,0 +1,17 @@
+{
+  "name": "module-two",
+  "version": "1.0.0",
+  "description": "Concurrent API Calls Simulation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "author": "Tamiru",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
